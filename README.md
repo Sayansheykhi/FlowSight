@@ -143,9 +143,9 @@ telegram:
 
 ### Signal Types
 
-- **🟢 LONG**: CVD rising + imbalance > 0.15 + price ≥ VWAP
-- **🔴 SHORT**: CVD falling + imbalance < -0.15 + price ≤ VWAP  
-- **⚪ WAIT**: All other market conditions
+- ** LONG**: CVD rising + imbalance > 0.15 + price ≥ VWAP
+- ** SHORT**: CVD falling + imbalance < -0.15 + price ≤ VWAP  
+- ** WAIT**: All other market conditions
 
 ### Confidence Scoring
 
