@@ -54,7 +54,7 @@ graph TB
     E3[Dashboard Visualization] --> E
 ```
 
-## 📊 Supported Markets
+##  Supported Markets
 
 | Exchange | Asset Types | Symbols |
 |----------|-------------|---------|
@@ -121,7 +121,7 @@ telegram:
   chat_id: "YOUR_CHAT_ID"
 ```
 
-## 📈 Order Flow Metrics
+##  Order Flow Metrics
 
 ### Core Metrics
 
@@ -139,7 +139,7 @@ telegram:
 - **Real-time Updates**: Metrics calculated every second
 - **Memory Efficient**: Configurable window sizes and history limits
 
-## 🎯 Signal Generation
+##  Signal Generation
 
 ### Signal Types
 
@@ -157,7 +157,7 @@ telegram:
 | 60-69% |  Low | Weak confirmation |
 | <60% |  Insufficient | Not suitable for trading |
 
-## 📊 Sample Output
+##  Sample Output
 
 ### Console JSON Output
 
@@ -210,7 +210,7 @@ telegram:
 🤖 FlowSight Engine
 ```
 
-## 📱 Dashboard
+##  Dashboard
 
 Access the real-time dashboard at `http://127.0.0.1:8050`
 
